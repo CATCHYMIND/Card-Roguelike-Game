@@ -1,0 +1,22 @@
+﻿Dimension,Value,CardCount
+CardType,Artifact,78
+CardType,Leader,52
+CardType,Special,249
+CardType,Stratagem,13
+CardType,Unit,1058
+Faction,Monsters,194
+Faction,Neutral,311
+Faction,Nilfgaard,178
+Faction,Northern Realms,196
+Faction,Scoia'tael,197
+Faction,Skellige,182
+Faction,Syndicate,192
+Tier,Bronze,588
+Tier,Gold,810
+Tier,Leader,52
+Rarity,Common,325
+Rarity,Epic,357
+Rarity,Legendary,505
+Rarity,Rare,263
+PresenceInRogueMage,Online-only,186
+PresenceInRogueMage,Shared,1264

@@ -1,0 +1,95 @@
+{
+  "project": "Rogue Mage Expansion",
+  "version": "0.3",
+  "generated_utc_note": "Generated from user-provided local data archives; source timestamps are preserved below.",
+  "source_files": {
+    "GWENT_online_data_definitions": "user-provided archive member; Info build marker 111000; XML archive timestamp 2023-11-22",
+    "Rogue_Mage_data_definitions": "user-provided archive member; Info build marker 8400 / ADVENTURE; XML archive timestamp 2022-06-13",
+    "RogueMage_Audit": "user-provided inventory CSV; 10,047 file records; includes Adventure/mapvisuals and FTUX Adventure JSON paths",
+    "GWENT_online_audit": "user-provided inventory CSV; 28,353 file records; includes cardassets scenes and textures paths"
+  },
+  "template_counts": {
+    "online_total_including_7_meta_definitions": 1457,
+    "rogue_total_including_7_meta_definitions": 1466,
+    "online_real_cards": 1450,
+    "rogue_real_cards": 1459,
+    "shared_real_card_ids": 1264,
+    "online_only_real_card_ids": 186,
+    "rogue_only_real_card_ids": 195
+  },
+  "online_card_types": {
+    "Artifact": 78,
+    "Leader": 52,
+    "Special": 249,
+    "Stratagem": 13,
+    "Unit": 1058
+  },
+  "online_factions": {
+    "Monsters": 194,
+    "Neutral": 311,
+    "Nilfgaard": 178,
+    "Northern Realms": 196,
+    "Scoia'tael": 197,
+    "Skellige": 182,
+    "Syndicate": 192
+  },
+  "ability_definition_comparison": {
+    "online_card_ability_definitions": 1457,
+    "rogue_card_ability_definitions": 1466,
+    "shared_card_ability_ids": 1271,
+    "online_node_types_declared": 336,
+    "rogue_node_types_declared": 294,
+    "online_cards_whose_ability_graph_uses_node_type_not_declared_in_rogue_abilities_xml": 100,
+    "distinct_online_node_types_not_declared_in_rogue_abilities_xml": 49,
+    "shared_online_ability_graphs_different_from_rogue": 767,
+    "shared_templates_with_gameplay_field_differences": 786,
+    "shared_cards_with_power_difference": 307,
+    "shared_cards_with_provision_difference": 314,
+    "warning": "A node type absent from Rogue Mage Abilities.xml is a data-definition compatibility warning, not proof the IL2CPP runtime lacks the implementation. Runtime loading/playtesting is required."
+  },
+  "recommended_integration_policy": {
+    "map": "Reuse Rogue Mage Adventure map graph and existing node families first.",
+    "card_source": "Use GWENT 11.10 data definitions as the card-library baseline.",
+    "shared_ids": "Do not overwrite Rogue Mage data blindly; compare each shared ID and deliberately select the Online template/ability where compatible.",
+    "online_only": "Import only after ability-node and art/audio/resource checks.",
+    "unsupported_node_classes": "First test whether runtime recognizes them; if not, re-express the ability with existing Rogue nodes where possible, otherwise implement only that missing capability.",
+    "run_rewards": "Keep Rogue Mage treasure/event/reward flow, replacing card-choice pools with the filtered Online card database."
+  },
+  "checkpoint_date": "2026-12-21",
+  "checkpoint_status": "Prebuild data foundation; no executable mod or runtime patch yet",
+  "sources_included_in_package": [
+    "source/GWENT_Online_and_RogueMage_DataDefinitions.zip",
+    "source/RogueMage_FileAudit.csv",
+    "source/GWENT_Online_FileAudit.csv",
+    "source/Initial_Online_vs_RogueMage_CardCatalog.csv"
+  ],
+  "design_decisions": {
+    "adventure_map": "Reuse Rogue Mage Adventure graph and node families first; create a separate variant after map assets are parsed.",
+    "card_baseline": "GWENT Online data marker 111000 / 11.10; keep raw source read-only.",
+    "deck_builder": "Constructed-style rules before Run; Rogue Mage progression/rewards during Run.",
+    "combat_rules": "Preserve Rogue Mage battle system and rules; no new combat rules in first release.",
+    "encounter_tiers": [
+      "Normal",
+      "Elite/Mini-boss",
+      "Final Boss"
+    ],
+    "new_boss_tier": "Deferred until stable and cost-effective.",
+    "enemy_ai": "Improve strategic selection without changing card Power or Provision.",
+    "checkpoint_policy": "Every project ZIP must contain #Report_PreBuild.md."
+  },
+  "external_reference_review": {
+    "official_deck_builder": "https://www.playgwent.com/en/decks/builder",
+    "observed_controls": [
+      "Create Deck",
+      "Import Decks",
+      "Library",
+      "Faction filter",
+      "Crafting cost filter",
+      "Card Type filter",
+      "Color filter",
+      "Card Set filter",
+      "Tag/Keyword filters"
+    ],
+    "interaction_limit": "Public HTML/text was inspected; live browser interaction, authentication and saving a deck were not verified."
+  }
+}
