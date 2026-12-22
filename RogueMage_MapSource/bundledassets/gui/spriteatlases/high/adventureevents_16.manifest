@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 3665634371
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 92c1874d530b51aaeffa9642c4a53629
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 8f81471f4cfc7bf93c7fa752ebb4eb40
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 687078895
+  Script: {instanceID: 0}
+Assets:
+- Assets/BundledAssets/GUI/SpriteAtlases/High/AdventureEvents_16/AdventureEvents_16.spriteatlas
+Dependencies: []

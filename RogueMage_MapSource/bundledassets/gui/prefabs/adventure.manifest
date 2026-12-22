@@ -1,0 +1,533 @@
+ManifestFileVersion: 0
+CRC: 3606058570
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f505c6cbe8f348e2b1ef213170228c17
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 457ffb7e007913abad708462704b4717
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 81
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 796a4c00a5170f247b19ce5d076c23c9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9c533e0049e72514288a05bc1b2bef3f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 97285c106b5103e4886caffb47b823e9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a84fa820f0bc65b408e4d38561c8330e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 45ad0c20fb10bee438c376d7fc650b7e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dab2fd2039b242546acf5630a84b2dad, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d17c9530ebf2c47448cecb3ce36d087d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 221d8f301a212e547893b9245ffa570a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f5640d40b0db91845ae430c7db89e00a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b3d179701b089a34d8a31a45aa3153cc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8869bd70eed03034d8872fe29e0e09f2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a75dbd70cbdc51a4ca3e3d5a57aa7878, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4f8188805ee911643bd2b67b18b4be01, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 732bdfb05fc6282449399765b84b805e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7ede63d0d939d0d4f95248b2301392f2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f60619d0e0cd5da4cbce4949a4bcc082, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 41a801f030cd25e4ab9a268028b9666a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d7895d01beb3a614fa1d22b5df6452da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: aa9ede1125ace6743a2f4189538e0ca1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 77084441b81c9704b8c51996969e5a60, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 72475d616b204118829b751fcd3b2d6f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 27c260912322d5a4da5c68777deea1fc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7f52ca9114243c941adda6d01efcb152, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2db062a1a58e4e94f9c16bf48f68e7e9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21e83fb1b543a8f4e98f4f811a779bc6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 325d8fb13d13cbc498732f3cd03f1c71, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ba1bd7e10f935ff488e5757a4d0039dd, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 312c48e1cbe290943bea085360a66ab7, type: 3}
+- Class: 114
+  Script: {fileID: -1254083943, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: 1980459831, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: 1741964061, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -2095666955, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -405508275, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -765806418, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: 1679637790, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -1200242548, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -98529514, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -146154839, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: -113659843, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: 1297475563, guid: f70555f144d8491a825f0804e09c671c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f441ab129b5a3094baca592f756cf2c4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3a0a15221a2a49d3aef6b4c9532efd81, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c62fbe229c341d241a8f0e86578d949f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 114e755296c0aa5468429edb35e68d10, type: 3}
+- Class: 114
+  Script: {fileID: 1980459831, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+- Class: 114
+  Script: {fileID: 1741964061, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+- Class: 114
+  Script: {fileID: -405508275, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+- Class: 114
+  Script: {fileID: -765806418, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+- Class: 114
+  Script: {fileID: 1679637790, guid: f5f67c52d1564df4a8936ccd202a3bd8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 101bd662b57040840ab3eff4b7822933, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1f82c1722239ce54886222c01d655be0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b214b3727e667434ab822be43ec4786e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fd208692a3195334c8a0e511d8718778, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 838eba92b69545544ac197277f58cd79, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ac4632a2f6464d1419257503e5b521ee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f5640dc21552dd84da59e304d00561a8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: acb2b1039e8cf4044bbdfa0cafad65e0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6a2bf303192c43d44829514091fc6da7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 33337e03072d98046b78964cde913571, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0d288023d0f893c4f8c6dbec897c25f2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d5088123d8a7f014ea6406758cb07bee, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 74dfce233ddb29b4294c3e23c1d3650d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 60d85743f20dbe549a26cb76d82c4e5e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7c9305532bd7a4647a642d364ffff6e0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 617214933d102fc4ca618d0ef9ee5153, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ef3e97c36ee34ed3ae08a289977f503e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2994dfd3fd334d01a5c550cd23008a31, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 00e746f318bc08049b3cb519ee4b7aa5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: df343b041da742040a2465435819481a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b106f2246aafea546bb84b213d81e899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 14c6292418567ed48afb72bd335888bb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9e265154dbe8fde4fb5f285e22af1766, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 76486964c442c0e42bf0c29ab9244967, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9bcffc64d31a526488b05f499beeecc3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e3a5b174273b2dd41be6c57e8566f2af, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f3650184880d5d84ba2ca861f3541ec4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2e27b584e3471784f8d590591144592b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e69c4d84caf9c8e46bf124d214d2cf38, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5bd2dcb420f4f98498eb6869bdf74621, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f4812c4ab6f3d54fb421e88d8e7a6df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6c9823c4f817c454aa054b653d44fb92, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 305557c49bfc30d4097af271084a2eaa, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cfa46fc4aaab3da428022276cd9dbf24, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6abfead4a3f868249ad7ab2eda571e66, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0d423fd4cee30c64486a2cdb90eb4e98, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a5cdb9f49c236364aba9bbf896e65bdb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0fd8e42538156e34196c5162337ac746, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fee0be35517bd0043a40c43e7c1f2ad2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a4edf55c108820499fa5dd2f48167b2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 901b3d658add5ef4fb96d090ed5dcd6e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 68ac6e65d8fc7c049b870028d50e2dd9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 48ffa1c585257824882b03bdbe4297c7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 21861cc5b3c7f0044981b555ddb7f90d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2d36b1e57e1f3d34aaa97582d0e1b776, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 25a75ce5495ff2b4cb8cd61897674d81, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 35fa560693b7f394cbeb29f3b573214e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a294c016ba72f7b4693f989874d17b8b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 909f03267a2d2504f8fc28855e3623e5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e9acd32691d7aee4cb556ee878730130, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9fff5b26345dd21408224587adf7f448, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c4680836798047e690ee18004da4c9f1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cee2e846f83220646a6916e8a5b502e1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 45ecca4610425ee428b6e6ab8334b151, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 98e732562524e96498e4f016150d4d3f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e48934868261cde4b87c0071409659a1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: bb740496318e8834c805e931290d3167, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 84ca69a6690a4ffbb234146bce707b38, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4c7a0fa60fb3df24ebf16dd621a31241, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 38ecd8b6d3ab41843a18ba0c0615f1eb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f5084ae6877fb67418c4afe6f7604b63, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 92c63707c36e1be4eb7b0cc13676a094, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a06c480793fa4b64490fd0b6e6522f09, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3056bb274403b0641aa55a08e8de93c0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 106d675758e14439940ae03de7c31dd1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 388f026777bae8744996de3b91d1b4ac, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0776227791ac6144d92e4dadd9042463, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3a11d877d837a044face676fc2a8f32e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d2c0ae878ee9d494592b4ebfb525eba0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9ab5b1a762233fb42bee9af449b6bd12, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4cfc40d7f1b6a4c4cb84d7398af2433f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fa0d3bd73bf9efe42958a30a4f5462b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8b06ace7cbca1de4789f173ec212be33, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88624c08cd7546b1a3970e0db233fbf3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b69a9128c70a2354fb728668b51c8af8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 561bae28d17e7c949afb01e6b2f478e6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 496f2e385b0c62542b5c739ccfafd8da, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 37842958dbf5eba4abcd83b13a3fc935, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8204b47889386394cbaf20b562582167, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f85f4978132061c4c9061b0c454ad3a7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 52cb9088418061a4597de7d4d21dc4a3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 69aa518842845904081429119a1eead4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6ad88f986534fcc4e97990dba6a341a3, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 23f563a8b01b53b4bb3c6ccef9681fac, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2cec6db8a14942c468c3a6a0a6da807c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fc4c58c8e32ece145be7dfee0edb7062, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f1fb68e86cc81c148be8c7cf72f55bd7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 756cf809cb841bc4faf80432a5f5f841, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d8f2319f3895594389e4202c278863d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3408db29fe3c961448308d93d8e93429, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6ee1be29bd0aaa649a181a3665a3a1e9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f240ee295b94e384289f20b586fcba19, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2ad1c7495554f6641874e993b8b3a49b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7f1db859880cd6c40ad228ee66af2b5f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e6649e6929c1b2a47a1178963c54bc87, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b243337914054f0c89b70993effab603, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 157a147995194834e8b931538d146176, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 97c7da99a2afc82468d9ab8cffb2877f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 643d39a9046376a4fb00cb941a586396, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7d85bba9ac481714891801883ab74da2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c0515fb91ac653746a922cf7b064f389, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: ab02ead99304c5a469f2e8322ecbd1b4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c7c67d2a6e774c60aeb34412891874cf, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 393e614a0c5c88e4e8dd297c72a3d4f5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fcd2364a65a155c449be686047168050, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 986eb09a0978df14fb69537d72d234bb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1ed8e69ac4a619b4aaa5f4f013ce1bda, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d79bcfba731c5db4dadc0ca7a2c907d1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1ff93bca249ed454ea0ba0df7da589a8, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9167c0dab0e9e2f4e8f50ff0003663fe, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e1b6c75b9f4f10a4cba3878e0e6478e4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 41f4216b1979ad74ca385e5c4cf6d123, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c2d07b9be19a5314184917e81e7a06f0, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e6ae6c9be84fd2f43b5858ffd28ad6f7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2cde22bb5cb36004f9a132d64f5b80b1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f659f7cbe4e14f747934f38e00fd908c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c86c7bebf58a4d04982cb2b5cc678785, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 687c54fb499935142ada0a007cacb33e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 530ca00c8d5612e489b8ca478bc6bc06, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5389c53cdbd461b4ea3ab3a35cbe9ee9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0282f66cfcf86ec4387ce4e90fdce7d9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 32f75d7c463b4700833c13ca9e2ed89f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 084635ac004f43c5a09dd1fd6d2bb0b7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b830b5bc47bb6ad42b34d9ed4269ec2f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 58ecadbc1389b8e4d9d68398b891443c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 408b61ec9f3054d4a83720230decac20, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2670d4fcadbe37340a0e0b0983b449d5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b03c78fcd77244a49b87b1b5df2b61f9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 800a192d2fba9374191288d0889d365a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f870693d3ab65c64eadcd7148046ada1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6f4d3d3da67dceb4799e1a3588ff96a7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6110ba5d5d3f2db4d853a92aabbb26cb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d5e5c77dbe67bb94d86bb9931f021038, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6783fb9d7b42ff64486c568a1cd78588, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f71c3dbd6c3ce4548aa2875851459242, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1c997ebda7cf423fac8626b3fe7486b5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e90e18dd4a044ff4394833216e6bf4d2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8702beedeecd5084882eb7b3845ddf2c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b0f030fd882c26b4f895ac7e102eeb38, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 35cd90fd1e72235438c0ec9663a09621, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 88337b1e84dc8a644a888499d8ef84f5, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 24bf903e6bf5cab4d842833a239e819b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6a79423e63fcef444915979abedf5359, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c8ab454e32c5e6149ac5d7c0eb5b229c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b970294e1188f3f439228b18d11858d2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 60db1b4ece58cce408e4400b49488704, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 69ac3e4e9dd79ee45a3d949f8f4ef021, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f762345e16b22c7489f143a96c3e0e88, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 18eacb5ea9f13c84194a3a485296d9d6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 20a6666e92b7901459378d231a55000b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc35cc6ec771af040a5434b2363ba354, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3742348efb59f2d44bdf45f70829d844, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 293cbd8e2458e834d9348debb723303d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7f3e399ed2973234dbd3a1ef31df2fd7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 56fd2c9ef347ab9449bc079e7df5685a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9f8070aef89d83149badd671bc560dea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 96c3a6ae39002824fba565a7e8e5e888, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d82becee168b45f43b267249401dd947, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a676940fce6344af1a70043b089a6c14, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 91db221f9607bb44fad1baf45ffd327c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2c8d663f90cc7604b9aa0641b190f055, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0c05225f2f58be242a83a1d9ecc618e1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6fdfd57f5cb739749b9e01a41878b33e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: e8d0e18fd819c39408c36138615b74a1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 07d8f8af76562d24799acc1c0cf193fb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 86aad5cf5cd055c449001d8e6bfd564b, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6e03d4ef566e28849a4cd8cbda67a01d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c1e968ef2d6a4f45aeb8ec453ee721f4, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 221
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+- Class: 225
+  Script: {instanceID: 0}
+- Class: 331
+  Script: {instanceID: 0}
+Assets:
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureRunSetupPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureStoryboardPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureVisualMapPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryTreasureChestPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureTreasureChestPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureCinematicPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureInGameSettingsPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureExplorationPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventurePlaceOfPowerPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureMainMenuPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIUnlockNotificationPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIRunSummaryPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryMutagenPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureDeckPreviewPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryAlchemySetPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureDeckListPreviewPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIGameplayFocusPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureEventPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryGrimoirePanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIBattleIntroPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIBattleOutcomePanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryNoticeboardPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureStartingScreenPanel.prefab
+- Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureLaboratoryPanel.prefab
+Dependencies:
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/vfx/cards
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/shared/deckbuilder
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/shared/global
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/vfx/common
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/shared/gameplay
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/shared/mainmenu
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/vfx/gameplay
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/fonts/base
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/vfx/ui/global
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/vfx/ui/shop
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/vfx/ui/gameplay
+- E:/Witcher.Origins.Client.Windows.Buildmachine/GwentUnity/Gwent/BuildCache/Windows/bundledassets_build/bundledassets/dependencies/shaderlibrary
