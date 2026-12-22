@@ -1,0 +1,35 @@
+﻿GWENT CARD ADAPTER CANDIDATE SELECTOR v0.2.0
+Timestamp: 2026-12-22 07:01:34
+MODE: READ-ONLY SOURCE DATA TEST; GAME FILES ARE NOT MODIFIED.
+Output: C:\Users\Dark Love\Desktop\GWENT_CardAdapter_Test_20261222_070134
+
+[PASS] Source root: G:\GWENT\Info\Project DLC\Adventure_Analysis
+[PASS] Source root: G:\GWENT\Info\Project DLC\RogueMage_MapSource
+[PASS] Source root: G:\GWENT\Info\#Project_Prebuild_v0.3
+
+===== SOURCE FILES =====
+Initial comparison: G:\GWENT\Info\#Project_Prebuild_v0.3\source\Initial_Online_vs_RogueMage_CardCatalog.csv
+Online card catalog: G:\GWENT\Info\#Project_Prebuild_v0.3\data\GWENT_11_10_CardCatalog.csv
+Compatibility matrix: G:\GWENT\Info\#Project_Prebuild_v0.3\data\Online_to_RogueMage_CardCompatibility.csv
+[PASS] Initial comparison rows: 1652
+[PASS] Online catalog rows: 1450
+[PASS] Compatibility rows: 1450
+
+===== CANDIDATE FILTER =====
+Shared rows with stable metadata and matching Online card rows: 788
+Compatible: 314; Adaptable: 471; Unsupported/needs review: 3
+Rejected records: 483
+[PASS] Real card candidate selected: Geralt of Rivia (TemplateId 112103; Unit)
+[PASS] Canonical adapter JSON written. This is not a live game/runtime test.
+
+===== UNIT TESTS =====
+[PASS] Selected record is marked shared: Presence=shared
+[PASS] TemplateId joins a real Online card row: TemplateId=112103; CardType=Unit
+[PASS] CardType is a recognized real card type: CardType=Unit
+[PASS] Ability/Power/Provision metadata unchanged: All three change flags are false.
+[PASS] Compatibility evidence contains no graph/node/ability-definition gaps: Assessment=Compatible
+[PASS] Adapter preserves Online and Rogue reference values: Online/Rogue names, power and provision fields are present for canonical output.
+TEST TOTAL: 6 passed; 0 failed
+
+LIMITATION: This validates source-data joins and metadata canonicalization only. It does not load a card into Unity, execute an Ability, or complete a Battle.
+Output directory: C:\Users\Dark Love\Desktop\GWENT_CardAdapter_Test_20261222_070134
