@@ -1,0 +1,339 @@
+{
+  "PrefabInfos": [
+    {
+      "PrefabID": -138425519,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureCinematicPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1499128659,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureDeckListPreviewPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -411942615,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureDeckPreviewPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1895570338,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureEventPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 156476615,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureExplorationPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -761787534,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureInGameSettingsPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1963781101,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureLaboratoryPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 2018765068,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureMainMenuPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 2090930619,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventurePlaceOfPowerPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 2001860500,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureRunSetupPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 159142194,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureStartingScreenPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1472659855,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureStoryboardPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -207570668,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureTreasureChestPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1357089284,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIAdventureVisualMapPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -745316966,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIBattleIntroPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1427356596,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIBattleOutcomePanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -1909821650,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIGameplayFocusPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -1183456962,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryAlchemySetPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -189698217,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryGrimoirePanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -1618629072,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryMutagenPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 541956715,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryNoticeboardPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -542499087,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UILaboratoryTreasureChestPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": -2054759263,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIRunSummaryPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 403380025,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Adventure/UIUnlockNotificationPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/adventure"
+    },
+    {
+      "PrefabID": 1044679596,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/App_Rating/UIAppRatingPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/app_rating"
+    },
+    {
+      "PrefabID": 1592887894,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Credits/UIMainMenuCreditsPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/credits"
+    },
+    {
+      "PrefabID": 783335051,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Debug_Base/UIConsolePrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/debug_base"
+    },
+    {
+      "PrefabID": -1790840723,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Debug_Tool/UIDebugToolCreateNewPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/debug_tool"
+    },
+    {
+      "PrefabID": -1826182642,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleCardPresentationPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": 444196869,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleChoicePrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": 769994554,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleDialoguePrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -1462970615,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleMessage_PlayerPassedPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": 375607375,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleMessage_RoundEndPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": 917048492,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleMessage_RoundStartPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -239528164,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleMessage_SpectatorMulliganPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -560745227,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleMessage_TurnChangePrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -545155576,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattlePrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": 1131663446,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIBattleResultsPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -1658057136,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIInGameSocialPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -1718188427,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIMulliganPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -738809171,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UIResultBannerPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": -1506427795,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Base/UITauntsPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_base"
+    },
+    {
+      "PrefabID": 842589574,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Intro/UIGameIntroRootPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_intro"
+    },
+    {
+      "PrefabID": -1173619066,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Game_Tutorial/UIRoundTutorialPopupPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/game_tutorial"
+    },
+    {
+      "PrefabID": 1643831172,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UICardPreviewPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": 1341913829,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UIGamepadCursorPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": -99710509,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UIMenusSocialPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": 871161294,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UINotificationsPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": 1706925887,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UIPlayerInfoOverlayPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": 889390096,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UIPopupPanelPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": 203862335,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UIRestrictionTimerPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": -1802410938,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Global_Base/UITooltipsPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/global_base"
+    },
+    {
+      "PrefabID": 1487937300,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Input_Blocker/UIInputBlockerPanelPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/input_blocker"
+    },
+    {
+      "PrefabID": -686871582,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Loading_Base/UILoadingScreenPanel.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/loading_base"
+    },
+    {
+      "PrefabID": -11299761,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Login_Base/UILoginPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/login_base"
+    },
+    {
+      "PrefabID": 937458335,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Login_MainMenu_NewUser/UICutscenePlayerPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/login_mainmenu_newuser"
+    },
+    {
+      "PrefabID": 1696570721,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Login_MainMenu_NewUser/UIEulaPanelPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/login_mainmenu_newuser"
+    },
+    {
+      "PrefabID": 1346342343,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Player_Profile/UIProfilePanelPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/player_profile"
+    },
+    {
+      "PrefabID": 2067370621,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Reward_Popup/UIRewardPopupPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/reward_popup"
+    },
+    {
+      "PrefabID": 681682073,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Settings/UISettingsPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/settings"
+    },
+    {
+      "PrefabID": 1902359736,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/ShopMenu_Base/UIShopGiftPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/shopmenu_base"
+    },
+    {
+      "PrefabID": -618104165,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/ShopMenu_Base/UIShopMenuPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/shopmenu_base"
+    },
+    {
+      "PrefabID": -1250264203,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/ShopMenu_Base/UIShopProductPreviewPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/shopmenu_base"
+    },
+    {
+      "PrefabID": 2019596743,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Tutorial_Base/UIImageAnimationPopupPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/tutorial_base"
+    },
+    {
+      "PrefabID": 673521567,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Tutorial_Base/UIPassiveDialogPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/tutorial_base"
+    },
+    {
+      "PrefabID": -373402751,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Tutorial_Base/UITutorialImagePopupPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/tutorial_base"
+    },
+    {
+      "PrefabID": 356917206,
+      "AssetPath": "Assets/BundledAssets/GUI/Prefabs/Tutorial_Base/UITutorialVideoPlayerPrefab.prefab",
+      "AssetBundleName": "bundledassets/gui/prefabs/tutorial_base"
+    }
+  ]
+}

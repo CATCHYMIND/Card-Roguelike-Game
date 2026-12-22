@@ -1,0 +1,40 @@
+﻿Index,Step,IntroActionIDs,NextStep,ConditionTypes,ConditionData
+1,Adventure_Begin,"700,703",Adventure_AfterFirstBattle,6,"[{""BattleType"": 0, ""BattleResult"": 7}]"
+2,Adventure_AfterFirstBattle,"800,701,701",Adventure_Map_Tutorial,100,"[""Exploration""]"
+3,Adventure_Map_Tutorial,"706,19,701",Adventure_Mulligan,,[]
+4,Adventure_Mulligan,703,limbo_of_the_lost,,[]
+5,limbo_of_the_lost,,Adventure_Laboratory_Lost,"100,102","[""Laboratory"", {""Value"": 1, ""Operation"": 0}]"
+5,limbo_of_the_lost,,Adventure_Laboratory_Win,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+5,limbo_of_the_lost,,Adventure_Laboratory_Win,100,"[""Laboratory""]"
+6,Adventure_Laboratory_Lost,19,Adventure_Laboratory_Win,,[]
+7,Adventure_Laboratory_Win,"701,705,701,705,705,701,705,705,701,705",Adventure_Laboratory_Transition,102,"[{""Value"": 1, ""Operation"": 0}]"
+7,Adventure_Laboratory_Win,"701,705,701,705,705,701,705,705,701,705",Adventure_Laboratory_Noticeboard_Win,101,"[""2665259f1dad17a478e42660ae375b1a""]"
+7,Adventure_Laboratory_Win,"701,705,701,705,705,701,705,705,701,705",Adventure_Laboratory_Transition_Save_and_Exit,,[]
+8,Adventure_Laboratory_Transition,,Adventure_Laboratory_Noticeboard_Lose,"100,102","[""Laboratory"", {""Value"": 2, ""Operation"": 0}]"
+8,Adventure_Laboratory_Transition,,Adventure_Laboratory_Noticeboard_Win,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+9,Adventure_Laboratory_Transition_Save_and_Exit,,Adventure_Laboratory_Noticeboard_Lose,"100,102","[""Laboratory"", {""Value"": 2, ""Operation"": 0}]"
+9,Adventure_Laboratory_Transition_Save_and_Exit,,Adventure_Laboratory_Noticeboard_Win,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+9,Adventure_Laboratory_Transition_Save_and_Exit,,Adventure_Laboratory_Ugly_Contingency_SNE_Lose,"100,102","[""Laboratory"", {""Value"": 1, ""Operation"": 0}]"
+10,Adventure_Laboratory_Ugly_Contingency_SNE_Lose,19,Adventure_Laboratory_Transition,,[]
+11,Adventure_Laboratory_Noticeboard_Lose,19,Adventure_Laboratory_Noticeboard_Win,,[]
+12,Adventure_Laboratory_Noticeboard_Win,"705,701,705",Adventure_Laboratory_Grimoire_Win,101,"[""2665259f1dad17a478e42660ae375b1a""]"
+12,Adventure_Laboratory_Noticeboard_Win,"705,701,705",Adventure_Laboratory_Noticeboard_Transition,102,"[{""Value"": 2, ""Operation"": 0}]"
+13,Adventure_Laboratory_Noticeboard_Transition,,Adventure_Laboratory_Grimoire_Lose,"100,102","[""Laboratory"", {""Value"": 3, ""Operation"": 0}]"
+13,Adventure_Laboratory_Noticeboard_Transition,,Adventure_Laboratory_Grimoire_Win,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+14,Adventure_Laboratory_Grimoire_Lose,19,Adventure_Laboratory_Grimoire_Win,,[]
+15,Adventure_Laboratory_Grimoire_Win,"705,701,705",Adventure_Laboratory_AlchemySet_Win,101,"[""2665259f1dad17a478e42660ae375b1a""]"
+15,Adventure_Laboratory_Grimoire_Win,"705,701,705",Adventure_Laboratory_Grimoire_Transition,102,"[{""Value"": 3, ""Operation"": 0}]"
+16,Adventure_Laboratory_Grimoire_Transition,,Adventure_Laboratory_AlchemySet_Lose,"100,102","[""Laboratory"", {""Value"": 4, ""Operation"": 0}]"
+16,Adventure_Laboratory_Grimoire_Transition,,Adventure_Laboratory_AlchemySet_Win,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+17,Adventure_Laboratory_AlchemySet_Lose,19,Adventure_Laboratory_AlchemySet_Win,,[]
+18,Adventure_Laboratory_AlchemySet_Win,"705,701,705",Adventure_Mutagens,101,"[""2665259f1dad17a478e42660ae375b1a""]"
+18,Adventure_Laboratory_AlchemySet_Win,"705,701,705",Adventure_Laboratory_AlchemySet_Transition,102,"[{""Value"": 4, ""Operation"": 0}]"
+19,Adventure_Laboratory_AlchemySet_Transition,,Adventure_Mutagens,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+19,Adventure_Laboratory_AlchemySet_Transition,,Adventure_Laboratory_keep_losing,"100,102","[""Laboratory"", {""Value"": 5, ""Operation"": 0}]"
+20,Adventure_Laboratory_keep_losing,19,Adventure_Laboratory_Keep_Losing_Transition,,[]
+21,Adventure_Laboratory_Keep_Losing_Transition,,Adventure_Mutagens,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+21,Adventure_Laboratory_Keep_Losing_Transition,,Adventure_Laboratory_running_out_of_Alzur_lines,"100,102","[""Laboratory"", {""Value"": 6, ""Operation"": 0}]"
+22,Adventure_Laboratory_running_out_of_Alzur_lines,19,Adventure_Laboratory_please_win,,[]
+23,Adventure_Laboratory_please_win,,Adventure_Mutagens,"100,101","[""Laboratory"", ""2665259f1dad17a478e42660ae375b1a""]"
+24,Adventure_Mutagens,"19,705,701,705",Adventure_End,8,"[{""ContentId"": 1361}]"
+25,Adventure_End,15,,,
