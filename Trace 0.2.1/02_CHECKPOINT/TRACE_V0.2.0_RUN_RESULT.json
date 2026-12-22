@@ -1,0 +1,40 @@
+{
+  "toolVersion": "0.2.0",
+  "runStatus": "FAILED_DURING_SUMMARY",
+  "observedError": "Argument types do not match",
+  "scanCompletedBeforeError": {
+    "sourceRootsFound": 3,
+    "looseTextFilesScanned": 21,
+    "matchesReported": 8,
+    "archivesFound": 1,
+    "archiveEntryCount": 1,
+    "archiveTextEntriesScanned": 0,
+    "archiveEntriesWithMatches": 0
+  },
+  "archive": "G:\\GWENT\\Info\\Project DLC\\Adventure_Analysis\\UnityFS_Extracted\\bundledassets\\gui\\prefabs\\adventure\\CAB-f76a916a128c8221f51b1559c4c3d0ef.zip",
+  "card": {
+    "templateId": "112103",
+    "name": "Geralt of Rivia",
+    "abilityText": "Deploy: Destroy an enemy unit with {power} or more power.",
+    "nodeReferences": [
+      "DestroyCardsNode",
+      "FilterCardListNode",
+      "FilterCardPowerNode",
+      "GetAbilityOwnerNode",
+      "GetCardsNode",
+      "GetOwnerOpponentPlayerIdNode",
+      "GetVarNode",
+      "PlayedTrigger",
+      "RequestCardTargetsNode"
+    ]
+  },
+  "unresolved": [
+    "value and source of {power}",
+    "full Ability definition",
+    "graph node connections and execution order",
+    "target selection semantics",
+    "Unity runtime execution",
+    "actual battle completion"
+  ],
+  "fixInNextVersion": "Convert all Generic.List values to ordinary arrays before PowerShell pipeline operations; write diagnostic output before compression; retain FATAL_ERROR.txt on unexpected failure."
+}

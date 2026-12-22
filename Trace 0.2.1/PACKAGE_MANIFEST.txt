@@ -1,0 +1,16 @@
+GWENT_Geralt_AbilityTrace_v0.2.1
+
+00_README_FIRST_FA.md
+01_TOOL\Trace_Geralt_Ability_From_Archives.ps1
+01_TOOL\Run_Geralt_Ability_Trace.bat
+02_CHECKPOINT\TRACE_V0.2.0_RUN_RESULT.md
+02_CHECKPOINT\TRACE_V0.2.0_RUN_RESULT.json
+02_CHECKPOINT\CHECKPOINT_FA.md
+03_PROJECT_NOTES\PROJECT_STATE_AND_HISTORY_FA.md
+03_PROJECT_NOTES\NEXT_STEP_FA.md
+03_PROJECT_NOTES\CHANGELOG_FA.md
+03_PROJECT_NOTES\SOURCE_PATHS.txt
+
+Purpose: fix Windows PowerShell 5.1 collection/pipeline failure and preserve project state across chats.
+Mode: read-only. Source roots and game installations are not modified.
+Important: runtime execution of card 112103 remains unverified.
