@@ -1,0 +1,7 @@
+﻿GWENT Geralt Ability Trace v0.2.1 package contents
+Tool: 01_TOOL\Trace_Geralt_Ability_From_Archives.ps1
+Launcher: 01_TOOL\Run_Geralt_Ability_Trace.bat
+Results: GERALT_112103_ABILITY_TRACE.json/.txt, MATCHES.csv, ZIP_ARCHIVE_INVENTORY.csv, SOURCE_INVENTORY.csv
+Checkpoint: 02_CHECKPOINT\CHECKPOINT_FA.md
+PowerShell 5.1 fix: Generic.List instances are converted with .ToArray() before pipeline operations.
+Read-only: source roots and game installations are not modified.
